@@ -15,13 +15,17 @@ public class BioPlantasGame extends ApplicationAdapter {
         System.out.println("🌱 BioPlantas iniciado");
     }
 
-    @Override
-    public void render() {
+    private int contador = 0;
 
-        Gdx.gl.glClearColor(0.1f, 0.5f, 0.1f, 1);
-        Gdx.gl.glClear(GL20.GL_COLOR_BUFFER_BIT);
+@Override
+public void render() {
+    Gdx.gl.glClearColor(0.1f, 0.5f, 0.1f, 1);
+    Gdx.gl.glClear(GL20.GL_COLOR_BUFFER_BIT);
 
+    if (++contador % 300 == 0) {
+        System.out.println("Render funcionando");
     }
+}
 
     @Override
     public void dispose() {
